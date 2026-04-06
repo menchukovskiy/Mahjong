@@ -166,6 +166,12 @@ canvas {
     animation: scaleBox .5s ease-out;
 }
 
+h2 {
+    font-size: 1.5rem;
+    color: #ddcfb1;
+    margin-bottom: 10px;
+}
+
 @keyframes scaleBox {
     from {
         opacity: 1;
