@@ -1,6 +1,3 @@
-// ...existing code...
-
-
 class Board {
     constructor(tiles) {
         this.tiles = tiles;

@@ -80,42 +80,5 @@ class Tile {
         ctx.drawImage(img, this.drawX, this.drawY, this.width, this.height);
     }
 
-    
-
-    /*draw(ctx, minX, maxX, minY, maxY) {
-        if (this.removed) return;
-
-        this.img = './assets/tiles/';
-        if (this.selected) {
-            this.img += 'selected/';
-        } else if (this.hovered) {
-            this.img += 'hovered/';
-        } else {
-            this.img += 'default/';
-        }
-
-        const sceneWidth = (maxX - minX + 1) * this.width;
-        const sceneHeight = (maxY - minY + 1) * this.height;
-        const offsetX = (canvas.width - sceneWidth) / 2;
-        const offsetY = (canvas.height - sceneHeight) / 2;
-
-        this.img += `${this.type}.png`;
-        const cover = new Image()
-        cover.src = this.img
-
-
-        this.drawX = this.x * this.width + offsetX - this.z * 5;
-        this.drawY = this.y * this.height - this.z * 10 + offsetY;
-
-
-        //this.x = this.x * this.width + offsetX;
-        //this.y = this.y * this.height - this.z * 10 + offsetY; // Смещение по высоте в зависимости от уровня
-
-
-        cover.onload = () => {
-           ctx.drawImage(cover, this.drawX, this.drawY, this.width, this.height) 
-        }
-
-    }*/
 
 }
